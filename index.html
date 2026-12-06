@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Music TikTok Generator</title>
-<meta name="description" content="A desktop app that creates vertical music videos with synced lyrics and lets the creator post them to their own TikTok account.">
+<meta name="description" content="A desktop app that creates vertical music videos with synced lyrics and uploads them to the creator's own YouTube channel as Shorts.">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" href="icon-1024.png">
 </head>
@@ -16,19 +16,20 @@
 <main><div class="wrap">
   <span class="pill">Windows desktop app</span>
   <h1>Music TikTok Generator</h1>
-  <p>Music TikTok Generator is a desktop application for Windows that helps a music creator produce
-  vertical (9:16) music videos: cinematic background footage, a selected song fragment and lyrics that are
-  synchronized with the music. The app runs entirely on the creator's own computer.</p>
+  <p>Music TikTok Generator is a desktop application for Windows that helps a music creator produce vertical (9:16)
+  music videos: background footage, a selected song fragment and lyrics that are synchronized with the music. The app
+  runs entirely on the creator's own computer.</p>
   <div class="grid">
-    <div class="card"><h3>Create</h3><p>Renders 1080×1920 MP4 videos locally with FFmpeg, with smooth transitions and readable lyric overlays.</p></div>
+    <div class="card"><h3>Create</h3><p>Renders 1080×1920 MP4 videos locally with FFmpeg, with transitions on the beat and readable lyric overlays.</p></div>
     <div class="card"><h3>Sync lyrics</h3><p>Uses a local speech-recognition model to place each lyric line at the right moment.</p></div>
-    <div class="card"><h3>Share to TikTok</h3><p>With the creator's permission, uploads a finished video to their own TikTok account as a draft (inbox) or post.</p></div>
+    <div class="card"><h3>Upload to YouTube</h3><p>With the creator's permission, uploads finished videos to their own YouTube channel as Shorts.</p></div>
   </div>
-  <h2>How TikTok is used</h2>
-  <p>The app uses TikTok Login Kit so the creator can connect <strong>their own</strong> TikTok account, and the
-  Content Posting API to send a video the creator selected to their TikTok inbox as a draft, or to post it after the
-  creator has chosen the privacy and interaction settings and given explicit consent. Nothing is posted without the
-  creator's action. The app does not read other users' data.</p>
+  <h2>How YouTube is used</h2>
+  <p>The app uses the YouTube Data API (YouTube API Services) so the creator can sign in with <strong>their own</strong>
+  Google account and upload videos they created with the app to <strong>their own</strong> YouTube channel, with the title,
+  description, tags, visibility and (optional) publish time the creator chooses. The app reads only the channel name and the
+  processing status of the videos it uploaded. It does not read, change or delete any other content and does not access data
+  of other users.</p>
   <p class="muted">See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.
   For questions, please open an issue on <a href="https://github.com/ParisAngelopoulos/music-tiktok-generator-site/issues">GitHub Issues</a>.</p>
 </div></main>
